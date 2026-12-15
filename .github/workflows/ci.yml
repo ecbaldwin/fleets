@@ -44,13 +44,13 @@ jobs:
       - run: cargo package --locked
 
   msrv:
-    name: Rust 1.85 MSRV
+    name: Rust 1.86 MSRV
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - uses: dtolnay/rust-toolchain@1.85.0
+      - uses: dtolnay/rust-toolchain@1.86.0
       - run: cargo check --locked --all-targets --no-default-features
       - run: cargo check --locked --all-targets --all-features
 
