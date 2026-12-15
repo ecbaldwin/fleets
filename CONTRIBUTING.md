@@ -4,7 +4,7 @@ Thanks for considering a contribution to fleets.
 
 ## Development
 
-Fleets requires Rust 1.85 or newer. Before opening a pull request, run:
+Fleets requires Rust 1.86 or newer. Before opening a pull request, run:
 
 ```sh
 cargo fmt --all -- --check
